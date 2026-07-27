@@ -1,0 +1,215 @@
+.claim-modal {
+  padding: 0;
+  overflow: hidden;
+  max-width: 620px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+/* Gradient Header */
+.claim-modal-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 28px 28px 24px;
+  position: relative;
+}
+
+.claim-modal-icon {
+  font-size: 36px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 2px 8px rgba(0,0,0,0.4));
+}
+
+.claim-modal-benefit {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.claim-modal-sub {
+  font-size: 13px;
+  color: rgba(255,255,255,0.7);
+  margin-top: 4px;
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: rgba(255,255,255,0.15);
+  border: none;
+  color: rgba(255,255,255,0.8);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.modal-close-btn:hover {
+  background: rgba(255,255,255,0.3);
+  color: #fff;
+}
+
+/* Status Banner */
+.claim-status-banner {
+  padding: 12px 28px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.claim-status-banner.confirmed {
+  background: rgba(16, 185, 129, 0.12);
+  color: #10B981;
+  border-bottom: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.claim-status-banner.rejected {
+  background: rgba(239, 68, 68, 0.1);
+  color: #EF4444;
+  border-bottom: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+/* Claim Form */
+.claim-form {
+  padding: 24px 28px;
+}
+
+.claim-form-title {
+  margin-bottom: 16px;
+}
+
+.auto-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(0, 111, 207, 0.12);
+  color: var(--amex-blue-light);
+  border: 1px solid rgba(0, 111, 207, 0.3);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  letter-spacing: 0.3px;
+}
+
+/* Field Grid */
+.field-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.field-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background 0.15s;
+}
+
+.field-row:last-child { border-bottom: none; }
+
+.field-row:hover { background: rgba(255,255,255,0.03); }
+
+.field-highlight {
+  background: rgba(0, 111, 207, 0.06);
+}
+
+.field-highlight .field-value {
+  color: var(--amex-blue-light);
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.field-label {
+  font-size: 13px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  min-width: 140px;
+}
+
+.field-value {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  text-align: right;
+}
+
+/* Description */
+.claim-description-box {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  margin-bottom: 20px;
+}
+
+.description-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.description-text {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* Notes */
+.notes-field {
+  margin-bottom: 4px;
+}
+
+.notes-label {
+  display: block;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.notes-input {
+  width: 100%;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  padding: 12px 14px;
+  resize: vertical;
+  transition: border-color 0.2s;
+}
+
+.notes-input:focus {
+  outline: none;
+  border-color: var(--amex-blue);
+}
+
+.notes-input::placeholder { color: var(--text-muted); }
+
+/* Actions */
+.modal-actions {
+  padding: 0 28px 28px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}

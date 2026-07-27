@@ -1,0 +1,114 @@
+.claims-history { animation: slideInUp 0.5s var(--ease-smooth); }
+
+.history-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.history-title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.history-table-wrap {
+  overflow: hidden;
+  padding: 0;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.history-table thead tr {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.history-table th {
+  padding: 14px 18px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.history-row {
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.history-row:last-child { border-bottom: none; }
+
+.history-row:hover {
+  background: rgba(255,255,255,0.03);
+}
+
+.history-row td {
+  padding: 14px 18px;
+  vertical-align: middle;
+}
+
+.benefit-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.benefit-emoji { font-size: 18px; }
+
+.benefit-name {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 13px;
+}
+
+.merchant-cell {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.meta-cell {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.amount-cell {
+  font-family: 'Space Grotesk', monospace;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.coverage-cell {
+  font-family: 'Space Grotesk', monospace;
+  font-weight: 700;
+  color: var(--success);
+}
+
+.view-btn {
+  background: none;
+  border: none;
+  color: var(--amex-blue-light);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.view-btn:hover {
+  background: rgba(0, 111, 207, 0.1);
+}
+
+@media (max-width: 768px) {
+  .history-table { font-size: 12px; }
+  .history-table th, .history-row td { padding: 10px 12px; }
+}

@@ -1,0 +1,229 @@
+.benefit-alerts-section {
+  margin-bottom: 32px;
+  animation: slideInUp 0.4s var(--ease-smooth);
+}
+
+.alerts-header {
+  margin-bottom: 16px;
+}
+
+.alerts-header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.alerts-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #F59E0B;
+  animation: pulse 1.5s infinite;
+  flex-shrink: 0;
+}
+
+.alerts-title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.alerts-count {
+  background: rgba(245, 158, 11, 0.15);
+  color: #F59E0B;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 1px 9px;
+}
+
+.alerts-subtitle {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-left: 18px;
+}
+
+/* Pipeline Steps */
+.pipeline-steps {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  padding: 14px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow-x: auto;
+}
+
+.pipeline-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.pipeline-step-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.pipeline-step-done .pipeline-step-num {
+  background: rgba(16, 185, 129, 0.15);
+  color: #10B981;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.pipeline-step-active .pipeline-step-num {
+  background: var(--amex-blue);
+  color: #fff;
+  animation: pulse 1.5s infinite;
+}
+
+.pipeline-step-label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pipeline-step-done .pipeline-step-label { color: #10B981; }
+.pipeline-step-active .pipeline-step-label { color: var(--amex-blue-light); }
+
+.pipeline-arrow {
+  font-size: 18px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+/* Alert Cards */
+.alerts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.alert-card {
+  background: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  animation: slideInRight 0.4s var(--ease-bounce) both;
+  transition: all 0.25s var(--ease-smooth);
+}
+
+.alert-card:hover {
+  border-color: rgba(255, 255, 255, 0.18);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.alert-band {
+  height: 4px;
+  width: 100%;
+}
+
+.alert-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 22px;
+}
+
+.alert-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  min-width: 0;
+}
+
+.alert-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.alert-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.alert-benefit-name {
+  font-weight: 700;
+  font-size: 15px;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.alert-merchant {
+  font-size: 14px;
+  color: var(--text-primary);
+  margin-top: 3px;
+  font-weight: 500;
+}
+
+.alert-meta {
+  display: flex;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.alert-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+.alert-coverage {
+  text-align: right;
+}
+
+.coverage-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.coverage-amount {
+  font-family: 'Space Grotesk', monospace;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.alert-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+@media (max-width: 768px) {
+  .alert-body {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .alert-right {
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .alert-actions {
+    flex-direction: row;
+  }
+}
