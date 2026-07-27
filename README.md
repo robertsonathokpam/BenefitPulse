@@ -1,11 +1,11 @@
-# BenefitPulse — Card Benefit Activation Engine
+# BenefitPulse - Card Benefit Activation Engine
 ### CodeStreet · American Express Hackathon
 
 > *Turning unused card protections into claims that file themselves.*
 
 ---
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```
 BenefitPulse/
@@ -13,7 +13,7 @@ BenefitPulse/
 │   ├── main.py           # FastAPI app + all API routes
 │   ├── models.py         # SQLAlchemy ORM models (User, CardTier, Transaction, Claim)
 │   ├── schemas.py        # Pydantic request/response schemas
-│   ├── rule_engine.py    # ⚡ Core benefit matching logic
+│   ├── rule_engine.py    #  Core benefit matching logic
 │   ├── database.py       # SQLAlchemy engine & session
 │   ├── seed.py           # Demo data seeder (Gold/Platinum/Centurion tiers)
 │   └── requirements.txt
@@ -39,7 +39,7 @@ BenefitPulse/
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Start the Backend (Terminal 1)
 
@@ -67,7 +67,7 @@ Frontend available at: **http://localhost:5173**
 
 ---
 
-## 🧠 The Rule Engine (How it Works)
+##  The Rule Engine (How it Works)
 
 The engine lives in [`backend/rule_engine.py`](backend/rule_engine.py).
 
@@ -119,7 +119,7 @@ The rules are defined as JSON in `CardTier.policies`, so they're data-driven and
 
 ---
 
-## 🔌 API Reference
+##  API Reference
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -148,7 +148,7 @@ curl -X POST http://localhost:8000/api/transactions \
 
 ---
 
-## 🎨 UI Components
+##  UI Components
 
 | Component | Purpose |
 |-----------|---------|
@@ -162,7 +162,7 @@ curl -X POST http://localhost:8000/api/transactions \
 
 ---
 
-## 🗃️ Database Schema
+##  Database Schema
 
 ```
 CardTier ──< User ──< Transaction ──< Claim
@@ -173,7 +173,7 @@ CardTier ──< User ──< Transaction ──< Claim
 
 ---
 
-## 🎯 Demo Scenarios
+##  Demo Scenarios
 
 | Swipe | Expected Result |
 |-------|----------------|
@@ -186,4 +186,4 @@ CardTier ──< User ──< Transaction ──< Claim
 
 ---
 
-*Built for CodeStreet — American Express Hackathon by Team BenefitPulse*
+*Built for CodeStreet - American Express Hackathon by Team BenefitPulse*
